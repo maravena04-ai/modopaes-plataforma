@@ -1,0 +1,8 @@
+:root { --mp-azul: #1f5fa8; }
+.barra { background: var(--mp-azul) !important; }
+.fondo-simple { background: #f3f5f9; }
+.cifra:hover { box-shadow: 0 .25rem .75rem rgba(0, 0, 0, .08); }
+.texto { white-space: pre-wrap; }
+.figura { max-width: 420px; max-height: 320px; background: #fff; border: 1px solid #e5e7eb; padding: 6px; }
+.tabla-permisos td, .tabla-permisos th { vertical-align: middle; }
+table.dataTable td { max-width: 420px; overflow-wrap: anywhere; }

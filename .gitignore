@@ -1,0 +1,5 @@
+config/config.php
+/salida/
+*.sql.gz
+*.zip
+.DS_Store

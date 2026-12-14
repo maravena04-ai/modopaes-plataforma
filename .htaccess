@@ -1,0 +1,11 @@
+# Para cPanel cuando el proyecto completo queda dentro de public_html (no se puede apuntar el dominio a public/):
+# todo se redirige a public/ y las carpetas app/, config/, database/ quedan bloqueadas.
+Options -Indexes
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteRule ^(app|config|database|scripts)(/|$) - [F,L]
+  RewriteRule ^(\.git|README\.md|CLAUDE\.md) - [F,L]
+  RewriteCond %{REQUEST_URI} !/public/
+  RewriteRule ^(.*)$ public/$1 [L]
+</IfModule>
